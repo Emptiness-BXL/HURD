@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Мой Сайт{% endblock %}</title>
+</head>
+<body>
+    <header>
+        <h1>Добро пожаловать на мой сайт</h1>
+          <ul>
+            <li><a href = "/home">Дом</a></li>
+            <li><a href = "/about">О компании</a></li>
+            <li><a href = "/store">Магазин</li>
+            <li><a href = "/boots">Обувь</li>
+          </ul>
+    </header>
+    <main>
+    </main>
+    <img src = "{% static 'images/Sky.jpg'}" alt = "Sky">
+</body>
+</html>
